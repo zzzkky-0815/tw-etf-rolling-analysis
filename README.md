@@ -1,4 +1,4 @@
-# tw-rtf-rolling-analysis
+# tw-etf-rolling-analysis
 # 台股市值型 (0050) vs. 高股息 (0056) 滾動報酬與抗跌能力實證分析 (2014–2026)
 
 ## 1. 研究背景與核心假設 (Background & Hypothesis)
